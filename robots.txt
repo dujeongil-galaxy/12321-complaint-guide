@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dujeongil-galaxy.github.io/12321-complaint-guide/sitemap.xml

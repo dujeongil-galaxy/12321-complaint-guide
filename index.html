@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>骚扰电话怎么投诉才管用？12321 举报全流程（为什么拉黑没用）</title>
+<meta name="description" content="拉黑骚扰电话为什么没用？12321（网络不良与垃圾信息举报受理中心）投诉流程实操图解：官网入口“投诉非受邀商业电话”、号码格式怎么填、投诉三次后运营商会关停线路的原理，一次讲清。">
+<meta name="keywords" content="骚扰电话,12321,投诉骚扰电话,举报骚扰电话,骚扰电话怎么投诉,拉黑没用,非受邀商业电话,垃圾短信举报,工信部,运营商关停">
+<meta name="author" content="风筝研究所">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dujeongil-galaxy.github.io/12321-complaint-guide/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="12321 投诉骚扰电话指南">
+<meta property="og:title" content="骚扰电话怎么投诉才管用？12321 举报全流程（为什么拉黑没用）">
+<meta property="og:description" content="拉黑只是自己手机关门，投诉才是从运营商那头掐线。12321 官网入口、填表要点、关停机制，一页看完。">
+<meta property="og:url" content="https://dujeongil-galaxy.github.io/12321-complaint-guide/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="骚扰电话怎么投诉才管用？12321 举报全流程">
+<meta name="twitter:description" content="拉黑没用，投诉才管用：12321 投诉骚扰电话的实操流程与原理。">
+<meta name="theme-color" content="#08090c">
+<style>
+  :root{
+    --bg:#08090c;
+    --bg2:#0e1016;
+    --fg:#f2f4f8;
+    --dim:#8b93a7;
+    --line:rgba(255,255,255,.08);
+    --red:#ff4d4d;
+    --green:#25d68a;
+    --blue:#4d8dff;
+    --amber:#ffc247;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--fg);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* 顶部进度条 */
+  #progress{
+    position:fixed;top:0;left:0;height:3px;width:0;
+    background:linear-gradient(90deg,var(--red),var(--amber),var(--green));
+    z-index:99;transition:width .1s linear;
+  }
+  /* 章节索引 */
+  #dots{
+    position:fixed;right:22px;top:50%;transform:translateY(-50%);
+    display:flex;flex-direction:column;gap:14px;z-index:98;
+  }
+  #dots a{
+    width:8px;height:8px;border-radius:50%;
+    background:rgba(255,255,255,.18);display:block;transition:.25s;
+  }
+  #dots a:hover{background:rgba(255,255,255,.5);}
+  #dots a.on{background:var(--amber);transform:scale(1.5);}
+
+  section{
+    min-height:100vh;
+    padding:12vh 8vw;
+    display:flex;flex-direction:column;justify-content:center;
+    position:relative;
+    border-bottom:1px solid var(--line);
+  }
+  .kicker{
+    font-size:13px;letter-spacing:.32em;color:var(--dim);
+    text-transform:uppercase;margin-bottom:26px;
+  }
+  h1{
+    font-size:clamp(34px,6.4vw,86px);
+    line-height:1.06;letter-spacing:-.02em;font-weight:800;
+  }
+  h2{
+    font-size:clamp(26px,3.6vw,50px);
+    line-height:1.18;letter-spacing:-.01em;font-weight:750;
+    margin-bottom:22px;
+  }
+  p.lead{
+    font-size:clamp(15px,1.5vw,21px);
+    line-height:1.85;color:#c3c9d8;max-width:760px;
+  }
+  .mark{color:var(--amber);}
+  .mark-red{color:var(--red);}
+  .mark-green{color:var(--green);}
+  .hl{
+    background:linear-gradient(transparent 62%,rgba(255,194,71,.32) 62%);
+    padding:0 2px;
+  }
+
+  /* 入场动画 */
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1);}
+  .rv.in{opacity:1;transform:none;}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+  /* 首屏 */
+  #s1{
+    background:
+      radial-gradient(900px 520px at 78% 18%,rgba(255,77,77,.16),transparent 70%),
+      radial-gradient(700px 480px at 12% 82%,rgba(77,141,255,.14),transparent 70%),
+      var(--bg);
+  }
+  .hero-stat{
+    display:flex;align-items:baseline;gap:10px;margin-top:38px;flex-wrap:wrap;
+  }
+  .num{
+    font-size:clamp(60px,12vw,150px);font-weight:850;line-height:.85;
+    letter-spacing:-.04em;
+    background:linear-gradient(180deg,#fff,#7d8496);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .num-unit{font-size:clamp(16px,1.9vw,26px);font-weight:600;color:var(--dim);margin-right:6px;}
+  .num-arrow{font-size:clamp(18px,2.2vw,32px);color:#555d70;margin:0 12px;}
+  .num-now{font-size:clamp(20px,2.7vw,38px);font-weight:750;color:var(--green);letter-spacing:-.01em;}
+  .hero-line{
+    margin-top:44px;padding-top:26px;border-top:1px solid var(--line);
+    font-size:clamp(15px,1.7vw,22px);color:#dfe3ec;max-width:820px;line-height:1.8;
+  }
+  .scroll-hint{
+    position:absolute;bottom:36px;left:8vw;font-size:12px;letter-spacing:.28em;color:var(--dim);
+  }
+  .scroll-hint::after{
+    content:"↓";display:inline-block;margin-left:10px;animation:bob 1.6s infinite;
+  }
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+  /* 对比双卡 */
+  .vs{
+    display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px;
+  }
+  .card{
+    border:1px solid var(--line);border-radius:18px;padding:32px 30px;
+    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;inset:0 auto 0 0;width:3px;
+  }
+  .card.bad::before{background:var(--red);}
+  .card.good::before{background:var(--green);}
+  .card h3{font-size:clamp(19px,2vw,26px);font-weight:750;margin-bottom:6px;display:flex;align-items:center;gap:10px;}
+  .tag{
+    font-size:12px;padding:3px 9px;border-radius:99px;font-weight:600;letter-spacing:.02em;
+  }
+  .tag.bad{background:rgba(255,77,77,.14);color:var(--red);border:1px solid rgba(255,77,77,.3);}
+  .tag.good{background:rgba(37,214,138,.13);color:var(--green);border:1px solid rgba(37,214,138,.3);}
+  .card p{font-size:clamp(14px,1.35vw,17px);line-height:1.9;color:#b6bccb;margin-top:14px;}
+  .card .big{
+    font-size:clamp(30px,4vw,52px);font-weight:800;letter-spacing:-.02em;margin-top:18px;
+  }
+  .card.bad .big{color:var(--red);}
+  .card.good .big{color:var(--green);}
+  .card .sub{font-size:13px;color:var(--dim);margin-top:6px;}
+
+  /* 定义块 */
+  .defbox{
+    margin-top:40px;border-left:3px solid var(--blue);padding:8px 0 8px 28px;max-width:860px;
+  }
+  .defbox .name{font-size:clamp(28px,4.4vw,58px);font-weight:850;letter-spacing:-.02em;}
+  .defbox .full{font-size:clamp(14px,1.5vw,19px);color:var(--dim);margin-top:10px;}
+  .kv{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:16px;margin-top:36px;
+  }
+  .kv div{
+    border:1px solid var(--line);border-radius:14px;padding:20px 22px;
+    background:rgba(255,255,255,.025);
+  }
+  .kv dt{font-size:12px;letter-spacing:.18em;color:var(--dim);margin-bottom:10px;}
+  .kv dd{font-size:clamp(15px,1.6vw,19px);font-weight:650;line-height:1.55;}
+
+  /* 流程 */
+  .flow{margin-top:48px;max-width:900px;}
+  .step{
+    display:grid;grid-template-columns:64px 1fr;gap:22px;padding:22px 0;
+    border-top:1px solid var(--line);
+  }
+  .step:last-child{border-bottom:1px solid var(--line);}
+  .step .idx{
+    font-size:13px;color:var(--dim);font-weight:700;letter-spacing:.1em;padding-top:4px;
+  }
+  .step .st{font-size:clamp(16px,1.75vw,21px);font-weight:700;margin-bottom:8px;}
+  .step .sd{font-size:clamp(14px,1.35vw,17px);line-height:1.85;color:#a9b0c1;}
+
+  /* 警示区 */
+  #s6{
+    background:radial-gradient(760px 420px at 72% 22%,rgba(255,194,71,.1),transparent 70%),var(--bg2);
+  }
+  .warn{
+    margin-top:38px;border:1px solid rgba(255,194,71,.28);border-radius:18px;
+    padding:28px 30px;background:rgba(255,194,71,.055);max-width:820px;
+  }
+  .warn .wt{font-size:14px;letter-spacing:.2em;color:var(--amber);margin-bottom:16px;}
+  .warn li{
+    list-style:none;font-size:clamp(14px,1.45vw,18px);line-height:1.9;color:#d6dae4;
+    padding-left:20px;position:relative;margin-bottom:10px;
+  }
+  .warn li::before{
+    content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-radius:50%;background:var(--amber);
+  }
+  .ok-list{margin-top:20px;}
+  .ok-list li::before{background:var(--green);}
+
+  /* 结尾 */
+  #s7{
+    background:radial-gradient(900px 620px at 50% 40%,rgba(37,214,138,.13),transparent 72%),var(--bg);
+    text-align:center;align-items:center;
+  }
+  #s7 h2{font-size:clamp(30px,5.4vw,72px);}
+  #s7 .lead{margin-top:24px;text-align:center;max-width:720px;}
+  .close-tag{
+    margin-top:48px;display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;
+  }
+  .close-tag span{
+    font-size:13px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);color:var(--dim);
+  }
+  footer{
+    padding:26px 8vw;font-size:12px;color:#5d6478;text-align:center;letter-spacing:.04em;
+    border-top:1px solid var(--line);
+  }
+
+  /* 常见问题 */
+  .faq{margin-top:34px;max-width:880px;}
+  .faq details{
+    border-top:1px solid var(--line);padding:20px 0;
+  }
+  .faq details:last-child{border-bottom:1px solid var(--line);}
+  .faq summary{
+    list-style:none;cursor:pointer;position:relative;padding-right:36px;
+    font-size:clamp(16px,1.7vw,21px);font-weight:700;color:#e8ebf2;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{
+    content:"+";position:absolute;right:4px;top:-2px;color:var(--dim);
+    font-size:24px;font-weight:400;transition:transform .2s;
+  }
+  .faq details[open] summary::after{transform:rotate(45deg);color:var(--amber);}
+  .faq p{
+    margin-top:14px;font-size:clamp(14px,1.35vw,17px);line-height:1.9;color:#a9b0c1;max-width:760px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .rv{opacity:1;transform:none;transition:none;}
+    .scroll-hint::after{animation:none;}
+  }
+
+  @media (max-width:720px){
+    section{padding:14vh 7vw;}
+    .vs{grid-template-columns:1fr;}
+    #dots{display:none;}
+    .step{grid-template-columns:40px 1fr;gap:14px;}
+  }
+</style>
+<noscript><style>.rv{opacity:1;transform:none;}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "如何通过 12321 投诉骚扰电话",
+      "description": "拉黑只是让手机不响，向 12321 投诉才能让运营商关停对方的电话线路。",
+      "totalTime": "PT1M",
+      "step": [
+        {"@type":"HowToStep","position":1,"name":"打开 12321 官网或公众号","text":"搜索进入 12321（网络不良与垃圾信息举报受理中心）官网，或使用其公众号。"},
+        {"@type":"HowToStep","position":2,"name":"找到投诉非受邀商业电话入口","text":"选择“投诉非受邀商业电话”，进入填表页面。"},
+        {"@type":"HowToStep","position":3,"name":"按规范填写骚扰号码","text":"手机号中间不能带空格；座机用短横线连接区号与号码。"},
+        {"@type":"HowToStep","position":4,"name":"选择骚扰形式与通话时长","text":"骚扰形式勾选“人工骚扰”，通话时长选择“三分钟以下”。"},
+        {"@type":"HowToStep","position":5,"name":"说明推销内容并提交","text":"写清哪家公司、推销什么业务，凑够字数后提交，全过程不到一分钟。"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"12321 是什么机构？","acceptedAnswer":{"@type":"Answer","text":"12321 全称网络不良与垃圾信息举报受理中心，由工业和信息化部委托中国互联网协会设立，受理骚扰电话、垃圾短信等举报。"}},
+        {"@type":"Question","name":"为什么拉黑骚扰电话没用？","acceptedAnswer":{"@type":"Answer","text":"拉黑只是在你的手机上拦截来电，对方拨打名单里你的号码依然能打通，换个号码继续打就失效。投诉会让运营商核实并关停对方线路。"}},
+        {"@type":"Question","name":"投诉几次骚扰电话才会生效？","acceptedAnswer":{"@type":"Answer","text":"同一号码累计投诉超过三次后，运营商会介入核实，查实后限制或关停该线路。"}},
+        {"@type":"Question","name":"投诉骚扰电话要收费吗？","acceptedAnswer":{"@type":"Answer","text":"免费，从官网或公众号的“投诉非受邀商业电话”入口填写提交即可，一般一分钟内完成。"}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div id="progress"></div>
+<nav id="dots">
+  <a href="#s1" class="on" aria-label="开篇"></a>
+  <a href="#s2" aria-label="对比"></a>
+  <a href="#s3" aria-label="12321"></a>
+  <a href="#s4" aria-label="原理"></a>
+  <a href="#s5" aria-label="操作"></a>
+  <a href="#s6" aria-label="填表细节"></a>
+  <a href="#s7" aria-label="结尾"></a>
+  <a href="#s8" aria-label="常见问题"></a>
+</nav>
+
+<!-- ===== 01 开篇 ===== -->
+<section id="s1">
+  <div class="kicker rv">骚扰电话 · 实战解法</div>
+  <h1 class="rv d1">骚扰电话，<br>拉黑<span class="mark-red">治不了</span>它，投诉<span class="mark-green">才真的疼</span>。</h1>
+
+  <div class="hero-stat rv d2">
+    <span class="num">3</span>
+    <span class="num-unit">个/天</span>
+    <span class="num-arrow">→</span>
+    <span class="num-now">现在一个月一两个</span>
+  </div>
+
+  <div class="hero-line rv d3">
+    号码没换，拦截软件也没装。虚拟号、境外号、乱七八糟的号轮着来，这中间只做了一件事：<span class="hl">只要接到骚扰电话，就立刻向 12321 投诉</span>。
+  </div>
+
+  <p class="lead rv d4" style="margin-top:26px;font-size:clamp(14px,1.4vw,18px);color:#8b93a7;line-height:1.9;">
+    这一页讲清三件事：为什么拉黑骚扰电话没用、12321（网络不良与垃圾信息举报受理中心）的投诉该走哪个入口、以及号码格式填错为什么会让这次举报白费。
+  </p>
+
+  <div class="scroll-hint rv d4">往下滚</div>
+</section>
+
+<!-- ===== 02 拉黑 vs 投诉 ===== -->
+<section id="s2">
+  <div class="kicker rv">01 / 两件完全不同的事</div>
+  <h2 class="rv d1">拉黑只管你的手机，<br>投诉动的是<span class="mark-green">它的线路</span>。</h2>
+  <p class="lead rv d2">
+    这是这件事最容易被误解的地方——大多数人以为拉黑＝让对方打不进来，其实只是让自己的手机不响。
+  </p>
+
+  <div class="vs">
+    <div class="card bad rv d3">
+      <h3>拉黑<span class="tag bad">自己关上门</span></h3>
+      <p>在对方那张拨打名单里，你的号码依然是个「能打通的活号」。今天这个号被你拉黑，明天人家换一个号接着打，你一点办法都没有。</p>
+      <div class="big">成本 ≈ 0</div>
+      <div class="sub">换号零门槛，对他们连痒都不痒</div>
+    </div>
+    <div class="card good rv d4">
+      <h3>投诉<span class="tag good">从源头掐线</span></h3>
+      <p>线索会直接进到运营商手里。一个号码被投诉多了要核实，查实就限制、就关停——推销公司得重新办线路、重新申请。</p>
+      <div class="big">成本 ↑↑</div>
+      <div class="sub">停一次，就是一笔实打实的钱</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 12321 ===== -->
+<section id="s3">
+  <div class="kicker rv">02 / 找对庙门</div>
+  <h2 class="rv d1">这个平台叫 <span class="mark">12321</span></h2>
+
+  <div class="defbox rv d2">
+    <div class="name">网络不良与垃圾信息举报受理中心</div>
+    <div class="full">由工业和信息化部委托中国互联网协会设立 · 骚扰电话、垃圾短信等投诉都归它受理</div>
+  </div>
+
+  <div class="kv rv d3">
+    <div><dt>它收什么</dt><dd>骚扰电话、垃圾短信<br>不良与垃圾信息</dd></div>
+    <div><dt>它怎么处理</dt><dd>把线索转交运营商<br>由运营商核实处置</dd></div>
+    <div><dt>要花钱吗</dt><dd>免费<br>一次不到一分钟</dd></div>
+  </div>
+</section>
+
+<!-- ===== 04 原理 ===== -->
+<section id="s4">
+  <div class="kicker rv">03 / 为什么它管用</div>
+  <h2 class="rv d1">投诉累计超过 3 次，<br>通道会被<span class="mark">从源头切断</span>。</h2>
+  <p class="lead rv d2">
+    这不是猜的。工信部专门发过整治骚扰电话的文件，里面白纸黑字写着：不符合使用规范的电话线路，一律关停。
+  </p>
+
+  <div class="flow">
+    <div class="step rv d2">
+      <div class="idx">STEP 1</div>
+      <div><div class="st">你提交一条投诉</div><div class="sd">号码、骚扰形式、通话时长、推销的是什么业务——填完提交即可。</div></div>
+    </div>
+    <div class="step rv d3">
+      <div class="idx">STEP 2</div>
+      <div><div class="st">线索转到运营商</div><div class="sd">同一号码的投诉不断累积，超过三次之后进入重点处置。</div></div>
+    </div>
+    <div class="step rv d4">
+      <div class="idx">STEP 3</div>
+      <div><div class="st">运营商在源头处理</div><div class="sd">核实后限制或关停该线路，打给你的通道被切断——不是你自己屏蔽，是它打不出来。</div></div>
+    </div>
+    <div class="step rv d5">
+      <div class="idx">STEP 4</div>
+      <div><div class="st">对方只能重新办号</div><div class="sd">号码被停就得重新申请线路，重复的成本会筛掉一批人。你每投诉一次，它的成本就涨一分。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 05 操作 ===== -->
+<section id="s5">
+  <div class="kicker rv">04 / 具体怎么做</div>
+  <h2 class="rv d1">两个入口，流程一样简单。</h2>
+
+  <div class="vs">
+    <div class="card rv d2" style="border-color:rgba(77,141,255,.28)">
+      <h3>官网<span class="tag" style="background:rgba(77,141,255,.14);color:var(--blue);border:1px solid rgba(77,141,255,.3)">主推</span></h3>
+      <p>搜索 12321 官网 → 找到「投诉非受邀商业电话」入口 → 填表提交。整个过程不到一分钟，也不用注册登录绕圈子。</p>
+      <div class="big" style="color:var(--blue)">&lt; 1 分钟</div>
+      <div class="sub">投诉一次，就完事一次</div>
+    </div>
+    <div class="card rv d3" style="border-color:rgba(255,255,255,.14)">
+      <h3>公众号<span class="tag" style="background:rgba(255,255,255,.08);color:#c3c9d8;border:1px solid var(--line)">备用</span></h3>
+      <p>手机上进行，操作流程和官网基本一致，适合懒得开电脑的时候随手投诉。</p>
+      <div class="big" style="color:#c3c9d8">同样流程</div>
+      <div class="sub">入口不同，表还是那张表</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 填表细节 ===== -->
+<section id="s6">
+  <div class="kicker rv">05 / 真正会翻车的地方</div>
+  <h2 class="rv d1">号码格式填错，<br>这一单可能就<span class="mark-red">白投诉</span>了。</h2>
+
+  <div class="warn rv d2">
+    <div class="wt">要注意</div>
+    <ul>
+      <li>手机号中间<span class="mark">不能带空格</span>，直接连着写。</li>
+      <li>座机要用<span class="mark">短横线</span>连接区号与号码。</li>
+    </ul>
+  </div>
+
+  <div class="warn ok-list rv d3" style="border-color:rgba(37,214,138,.26);background:rgba(37,214,138,.05)">
+    <div class="wt" style="color:var(--green)">不用纠结的</div>
+    <ul>
+      <li>骚扰形式：勾「人工骚扰」就行。</li>
+      <li>通话时长：选「三分钟以下」。</li>
+      <li>投诉理由：不用写得多精彩，说清哪家公司、推销什么业务，凑够字数提交即可。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 07 结尾 ===== -->
+<section id="s7">
+  <div class="kicker rv">06 / 算一笔账</div>
+  <h2 class="rv d1">沉默，电话不会变少；<br>投诉，它才会真的变少。</h2>
+  <p class="lead rv d2">
+    别做那个只会默默拉黑的老实人。不到一分钟一次的操作，换后面一整个月的清净——这买卖怎么算都划算。
+  </p>
+  <div class="close-tag rv d4">
+    <span>号码没换</span>
+    <span>没装拦截软件</span>
+    <span>只投诉</span>
+    <span>一天三个 → 一月一两个</span>
+  </div>
+</section>
+
+<!-- ===== 08 常见问题 ===== -->
+<section id="s8" style="min-height:auto;padding-top:11vh;padding-bottom:11vh;">
+  <div class="kicker rv">07 / 常见问题</div>
+  <h2 class="rv d1">几个总被追问的点</h2>
+
+  <div class="faq rv d2">
+    <details>
+      <summary>12321 是什么机构？是官方渠道吗？</summary>
+      <p>12321 全称网络不良与垃圾信息举报受理中心，由工业和信息化部委托中国互联网协会设立，受理骚扰电话、垃圾短信等举报，属于官方受理渠道，不是民间举报平台。</p>
+    </details>
+    <details>
+      <summary>投诉骚扰电话要收费吗？要注册账号吗？</summary>
+      <p>免费。从官网或公众号进入「投诉非受邀商业电话」入口，填写号码与推销内容即可提交，一般一分钟内完成。</p>
+    </details>
+    <details>
+      <summary>为什么我拉黑了还是有骚扰电话？</summary>
+      <p>拉黑只是在你的手机上拦截来电，对方那张拨打名单里你的号码依然能打通。换个号码继续打，你的拦截名单就失效；投诉则会让运营商核实并关停对方的线路，成本落在对方身上。</p>
+    </details>
+    <details>
+      <summary>投诉几次才会生效？</summary>
+      <p>按公开说法，同一号码的投诉累计超过三次后，运营商会介入核实，查实后限制或关停该线路。工信部整治骚扰电话的文件也明确，不符合使用规范的电话线路一律关停。</p>
+    </details>
+    <details>
+      <summary>号码填错了会怎样？</summary>
+      <p>手机号中间不要留空格、座机用短横线连接区号，格式不对会导致线索无法落到对应线路，这一单可能就白投诉了。</p>
+    </details>
+  </div>
+</section>
+
+<footer>内容整理自公开科普视频观点 · 具体受理范围与材料要求以 12321 官方页面为准</footer>
+
+<script>
+  // 滚动进度条
+  var bar = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var p = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    bar.style.width = (p*100).toFixed(2) + '%';
+  }
+  document.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // 入场动画
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); }
+    });
+  }, {threshold:0.18});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  // 右侧章节指示
+  var dots = Array.prototype.slice.call(document.querySelectorAll('#dots a'));
+  var secs = dots.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var io2 = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        var i = secs.indexOf(e.target);
+        dots.forEach(function(d,j){ d.classList.toggle('on', i===j); });
+      }
+    });
+  }, {threshold:0.4});
+  secs.forEach(function(s){ if(s) io2.observe(s); });
+</script>
+</body>
+</html>
