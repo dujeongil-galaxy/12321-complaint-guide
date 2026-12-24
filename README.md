@@ -1,5 +1,7 @@
 # 骚扰电话怎么投诉才管用？12321 举报全流程
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 > 拉黑只是让自己的手机关门，投诉才是从运营商那头掐线。
 > 在线版：https://dujeongil-galaxy.github.io/12321-complaint-guide/
 
